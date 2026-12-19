@@ -31,6 +31,15 @@ Run: compile both files and run `UserDemo`.
 - select a user and update the name and email (the ID field is locked, because `userId` is read-only)
 - clear the form
 
+### UML class diagram (relationships)
+
+![Demo 2 UML class diagram](demo2-javafx-gui/uml/Food%20Rescue%20System%20-%20Demo%202%20UML.svg)
+
+- **Inheritance:** `UserProfileView` extends `Application`, and `Donor` and `Recipient` extend `User`.
+- **Aggregation (1 to 0..\*):** one `UserProfileView` manages zero or more `User` objects.
+
+The editable version is `demo2-javafx-gui/uml/Food Rescue System - Demo 2.drawio`; open it at app.diagrams.net.
+
 ### How to run (NetBeans, Maven JavaFX project)
 
 1. Put `User.java` and `UserProfileView.java` in the package `com.mycompany.testfx`.
